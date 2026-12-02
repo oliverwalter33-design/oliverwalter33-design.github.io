@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LookClick – Eye Control for Mac on Apple Vision Pro</title>
+<meta name="description" content="LookClick shows your Mac as a sharp window in Apple Vision Pro. Look at something and pinch to click.">
+<link rel="stylesheet" href="lookclick.css">
+<link rel="icon" href="favicon.png">
+</head>
+<body>
+<main>
+  <header class="top">
+    <img src="icon.png" alt="">
+    <div><b>LookClick</b><small>WaltHorizon Studios</small></div>
+    <a class="lang" href="de.html" hreflang="de">Deutsch</a>
+  </header>
+
+  <h1>Your Mac in Vision Pro. Controlled with your eyes.</h1>
+  <p class="lead">LookClick brings your Mac into Apple Vision Pro as a big, sharp window. Look at a button, pinch your fingers, and it’s clicked. Mouse and trackpad can stay where they are.</p>
+
+  <p style="margin-top:22px">
+    <a class="btn" href="LookClick-Helper.zip" download>Download LookClick Helper for Mac</a>
+  </p>
+  <p class="dim small">Free · 1.4 MB · macOS 14 or later · signed and notarized by Apple<br>
+  LookClick itself is on the <a href="https://apps.apple.com/app/id6842085628">App Store for Apple Vision Pro</a> (one-time purchase, no subscription).</p>
+
+  <img class="shot" src="shot-window.jpg" alt="A Mac desktop shown as a large window above two monitors on a desk" width="1600" height="900">
+  <p class="caption">The window mode: place your Mac anywhere in the room and make it as big as you like.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Look and pinch</h3>
+      <p>The pointer jumps to wherever you look. Let go of the pinch and it clicks. Scroll, drag and right-click work too.</p>
+    </div>
+    <div class="card">
+      <h3>Sharp text</h3>
+      <p>Up to 5K at 60 frames per second, without the shimmer you sometimes get at the edge of your view.</p>
+    </div>
+    <div class="card">
+      <h3>Typing</h3>
+      <p>Use your Mac’s own keyboard, which you can see through Vision Pro, or the keyboard under the window.</p>
+    </div>
+    <div class="card">
+      <h3>Stays on your network</h3>
+      <p>Vision Pro talks directly to your Mac. Encrypted, protected by a pairing code, no account, no tracking.</p>
+    </div>
+  </div>
+
+  <h2 id="guide">How to set it up</h2>
+
+  <h3>What you need</h3>
+  <ul>
+    <li>Apple Vision Pro with visionOS 26 or later and the LookClick app</li>
+    <li>A Mac with macOS 14 or later and LookClick Helper (free, download above)</li>
+    <li>Both on the same Wi‑Fi network</li>
+  </ul>
+
+  <h3>1. On your Mac (once, about 2 minutes)</h3>
+  <ol>
+    <li>Download <b>LookClick Helper</b>, open the zip file and drag the app into your <b>Applications</b> folder.</li>
+    <li>Open it. A LookClick icon appears in the menu bar at the top right.</li>
+    <li>Open <b>System Settings › Privacy &amp; Security</b> and turn on “LookClick Helper” under
+      <ul>
+        <li><b>Local Network</b>, so Vision Pro can find your Mac</li>
+        <li><b>Accessibility</b>, so clicks and pointer movement reach your Mac</li>
+        <li><b>Screen &amp; System Audio Recording</b>, so the picture can be sent</li>
+      </ul>
+    </li>
+    <li>Quit and reopen LookClick Helper once.</li>
+    <li>Tip: choose <b>Start at login</b> in the menu bar icon, then the helper runs after every restart.</li>
+  </ol>
+  <p>If your Mac has more than one display, pick the one you want to see under <b>Display</b> in the same menu.</p>
+
+  <h3>2. On Vision Pro (first start)</h3>
+  <ol>
+    <li>Open <b>LookClick</b> and allow the requests, for example for the local network.</li>
+    <li>On your Mac, click the LookClick icon in the menu bar. You’ll see a 6‑digit <b>pairing code</b>.</li>
+    <li>Type that code into LookClick on Vision Pro. You only do this once.</li>
+    <li>Tap your Mac’s name. Its screen opens as a window in front of you.</li>
+  </ol>
+  <p>Move the window with the bar underneath it, and make it bigger by dragging a corner, like any other window in Vision Pro.</p>
+
+  <h3>3. Controls</h3>
+  <table>
+    <tr><th>What you want</th><th>Hand</th><th>How</th></tr>
+    <tr><td>Move the pointer</td><td>right</td><td>Look at the spot, pinch thumb and index finger</td></tr>
+    <tr><td>Fine pointer movement</td><td>right</td><td>Keep the fingers together and move your hand</td></tr>
+    <tr><td>Click</td><td>right</td><td>Let go, the click lands at the pointer</td></tr>
+    <tr><td>Drag (windows, files)</td><td>right</td><td>Tap twice, hold on the second tap, move, let go</td></tr>
+    <tr><td>Right-click</td><td>left</td><td>Short pinch</td></tr>
+    <tr><td>Scroll</td><td>left</td><td>Pinch and move your hand up or down</td></tr>
+    <tr><td>Type</td><td>both</td><td>On your Mac’s keyboard, or with the keyboard button under the window. It also opens by itself when you click into a text field.</td></tr>
+  </table>
+  <p>Your hand can rest comfortably in your lap. You can also touch the window directly with your finger: tap to click, swipe to scroll.</p>
+
+  <h3>Image quality</h3>
+  <p>In the <b>…</b> menu of the LookClick start window you can choose between <b>Balanced</b>, <b>Sharp</b> and <b>Maximum</b>. Maximum needs a fast Wi‑Fi connection. If the picture stutters, pick one step lower.</p>
+
+  <h2 id="monitor">On your real monitor <span class="badge">experimental</span></h2>
+  <img class="shot" src="shot-monitor.jpg" alt="Two real monitors on a desk, each showing a sharp live picture of the Mac" width="1600" height="900">
+  <p>Instead of a window, LookClick can put the sharp picture right into the frame of your real monitor, on two or three monitors at the same time. Tap <b>Show on the real monitor (experimental)</b> in the start window.</p>
+  <ol>
+    <li>Your Mac briefly shows a colorful pattern on each display.</li>
+    <li>Look at each monitor calmly for about 2 seconds.</li>
+    <li>The pattern disappears and the live picture appears in its place. Every gesture goes to the monitor you’re looking at.</li>
+  </ol>
+  <div class="note">This mode is still experimental. Vision Pro slightly corrects the camera image of your room, so with fast head movements the picture can trail the real monitor a little. Flat monitors only. To go back to the window, pinch with both hands and pull them apart.</div>
+
+  <h2 id="help">If something doesn’t work</h2>
+  <table>
+    <tr><th>Problem</th><th>Solution</th></tr>
+    <tr><td>“Mac not responding”</td><td>Check that LookClick Helper is running on your Mac and both devices are on the same Wi‑Fi. On Vision Pro: Settings › Privacy &amp; Security › Local Network › turn on LookClick.</td></tr>
+    <tr><td>“That code is wrong”</td><td>The current code is in the menu bar on your Mac, under the LookClick icon.</td></tr>
+    <tr><td>The picture stays black</td><td>Allow <b>Screen &amp; System Audio Recording</b> for LookClick Helper and restart the helper.</td></tr>
+    <tr><td>Clicks don’t arrive</td><td>Allow <b>Accessibility</b> for LookClick Helper.</td></tr>
+    <tr><td>Picture stutters</td><td>Choose a lower image quality in the … menu, or move closer to your Wi‑Fi router.</td></tr>
+    <tr><td>“Another device is using your Mac”</td><td>Tap <b>Connect here</b>.</td></tr>
+    <tr><td>Monitor mode: no picture appears</td><td>Sit closer or more directly in front of the monitor, good room light helps, then tap <b>Search again</b>.</td></tr>
+  </table>
+  <p>Still stuck? Write to <a href="mailto:walthorizon@gmx.de?subject=LookClick">walthorizon@gmx.de</a>. More on the <a href="support.html">support page</a>.</p>
+
+  <nav class="links">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="../impressum.html">Legal notice</a>
+    <a href="de.html" hreflang="de">Deutsch</a>
+  </nav>
+  <footer>© 2026 WaltHorizon Studios · Oliver Walter · Apple Vision Pro, Mac and macOS are trademarks of Apple Inc.</footer>
+</main>
+</body>
+</html>
