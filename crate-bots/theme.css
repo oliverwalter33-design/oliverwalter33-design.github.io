@@ -1,0 +1,3 @@
+/* Crate Bots: Farbschema auf Basis der gemeinsamen style.css */
+:root{--bg:#103a37;--panel:#15504b;--line:#22b8ab;--text:#fbf6e9;--dim:#bfe3dd;--amber:#ffc53d}
+h1{color:#ffc53d}
