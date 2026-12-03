@@ -1,0 +1,152 @@
+{
+"en-US": {
+"name": "Winter Fest",
+"shortDescription": "Advent calendar, gingerbread & festive pets",
+"longDescription": "Open an Advent calendar door every day, collect gingerbread and trade it for festive animals and decorations."
+},
+"en-GB": {
+"name": "Winter Fest",
+"shortDescription": "Advent calendar, gingerbread & festive pets",
+"longDescription": "Open an Advent calendar door every day, collect gingerbread and trade it for festive animals and decorations."
+},
+"en-AU": {
+"name": "Winter Fest",
+"shortDescription": "Advent calendar, gingerbread & festive pets",
+"longDescription": "Open an Advent calendar door every day, collect gingerbread and trade it for festive animals and decorations."
+},
+"en-CA": {
+"name": "Winter Fest",
+"shortDescription": "Advent calendar, gingerbread & festive pets",
+"longDescription": "Open an Advent calendar door every day, collect gingerbread and trade it for festive animals and decorations."
+},
+"fr-FR": {
+"name": "Fête d'hiver",
+"shortDescription": "Calendrier de l'Avent et pains d'épices",
+"longDescription": "Ouvre chaque jour le calendrier de l'Avent, collecte des pains d'épices et échange-les contre des animaux festifs."
+},
+"fr-CA": {
+"name": "Fête d'hiver",
+"shortDescription": "Calendrier de l'Avent et pains d'épices",
+"longDescription": "Ouvre chaque jour le calendrier de l'Avent, collecte des pains d'épices et échange-les contre des animaux festifs."
+},
+"es-ES": {
+"name": "Fiesta de invierno",
+"shortDescription": "Calendario de Adviento y pan de jengibre",
+"longDescription": "Abre una casilla del calendario de Adviento cada día, reúne pan de jengibre y cámbialo por animales y adornos festivos."
+},
+"es-MX": {
+"name": "Fiesta de invierno",
+"shortDescription": "Calendario de Adviento y pan de jengibre",
+"longDescription": "Abre una casilla del calendario de Adviento cada día, reúne pan de jengibre y cámbialo por animales y adornos festivos."
+},
+"it": {
+"name": "Festa d'inverno",
+"shortDescription": "Calendario dell'Avvento e pan di zenzero",
+"longDescription": "Apri ogni giorno una casella del calendario dell'Avvento, raccogli pan di zenzero e scambialo con animali e decorazioni."
+},
+"pt-BR": {
+"name": "Festa de Inverno",
+"shortDescription": "Calendário do Advento e biscoitos de gengibre",
+"longDescription": "Abra uma janela do calendário do Advento todo dia, junte biscoitos de gengibre e troque por animais e enfeites festivos."
+},
+"pt-PT": {
+"name": "Festa de Inverno",
+"shortDescription": "Calendário do Advento e biscoitos de gengibre",
+"longDescription": "Abre todos os dias o calendário do Advento, junta biscoitos de gengibre e troca-os por animais e enfeites festivos."
+},
+"nl-NL": {
+"name": "Winterfeest",
+"shortDescription": "Adventskalender, peperkoek en feestdieren",
+"longDescription": "Open elke dag een deurtje van de adventskalender, verzamel peperkoek en ruil die voor feestelijke dieren en decoraties."
+},
+"pl": {
+"name": "Zimowe święto",
+"shortDescription": "Kalendarz adwentowy i pierniki",
+"longDescription": "Codziennie otwieraj okienko kalendarza adwentowego, zbieraj pierniki i wymieniaj je na świąteczne zwierzęta i ozdoby."
+},
+"tr": {
+"name": "Kış Şenliği",
+"shortDescription": "Advent takvimi ve zencefilli kurabiye",
+"longDescription": "Her gün advent takviminden bir kapı aç, zencefilli kurabiye topla ve şenlikli hayvanlar ile süslerle değiştir."
+},
+"ru": {
+"name": "Зимний праздник",
+"shortDescription": "Адвент-календарь и пряники",
+"longDescription": "Каждый день открывай окошко адвент-календаря, собирай пряники и меняй их на праздничных животных и украшения."
+},
+"uk": {
+"name": "Зимове свято",
+"shortDescription": "Адвент-календар і пряники",
+"longDescription": "Щодня відкривай віконце адвент-календаря, збирай пряники й обмінюй їх на святкових тварин і прикраси."
+},
+"ja": {
+"name": "冬祭り",
+"shortDescription": "アドベントカレンダーとジンジャーブレッド",
+"longDescription": "毎日アドベントカレンダーを開けてジンジャーブレッドを集め、お祝いの動物やデコレーションと交換しよう。"
+},
+"ko": {
+"name": "겨울 축제",
+"shortDescription": "대림절 달력과 진저브레드",
+"longDescription": "매일 대림절 달력을 열고 진저브레드를 모아 축제 동물과 장식으로 교환하세요."
+},
+"zh-Hans": {
+"name": "冬日庆典",
+"shortDescription": "降临节日历与姜饼",
+"longDescription": "每天打开一格降临节日历，收集姜饼，换取节日动物和装饰。"
+},
+"zh-Hant": {
+"name": "冬日慶典",
+"shortDescription": "降臨節日曆與薑餅",
+"longDescription": "每天打開一格降臨節日曆，收集薑餅，換取節日動物和裝飾。"
+},
+"id": {
+"name": "Festival Musim Dingin",
+"shortDescription": "Kalender Advent & kue jahe",
+"longDescription": "Buka satu pintu Kalender Advent setiap hari, kumpulkan kue jahe, dan tukar dengan hewan serta dekorasi meriah."
+},
+"ms": {
+"name": "Pesta Musim Sejuk",
+"shortDescription": "Kalendar Advent & biskut halia",
+"longDescription": "Buka satu pintu Kalendar Advent setiap hari, kumpul biskut halia dan tukar dengan haiwan serta hiasan perayaan."
+},
+"th": {
+"name": "เทศกาลฤดูหนาว",
+"shortDescription": "ปฏิทินแอดเวนต์และขนมปังขิง",
+"longDescription": "เปิดปฏิทินแอดเวนต์ทุกวัน สะสมขนมปังขิง แล้วแลกเป็นสัตว์และของตกแต่งธีมเทศกาล"
+},
+"vi": {
+"name": "Lễ hội mùa đông",
+"shortDescription": "Lịch Mùa Vọng và bánh gừng",
+"longDescription": "Mở một ô Lịch Mùa Vọng mỗi ngày, thu thập bánh gừng và đổi lấy thú nuôi cùng đồ trang trí lễ hội."
+},
+"ar-SA": {
+"name": "مهرجان الشتاء",
+"shortDescription": "رزنامة الأعياد وكعك الزنجبيل",
+"longDescription": "افتح نافذة في رزنامة الأعياد كل يوم، واجمع كعك الزنجبيل واستبدله بحيوانات وزينة احتفالية."
+},
+"sv": {
+"name": "Vinterfest",
+"shortDescription": "Adventskalender och pepparkakor",
+"longDescription": "Öppna en lucka i adventskalendern varje dag, samla pepparkakor och byt dem mot festliga djur och dekorationer."
+},
+"da": {
+"name": "Vinterfest",
+"shortDescription": "Julekalender og honningkager",
+"longDescription": "Åbn en låge i julekalenderen hver dag, saml honningkager og byt dem til festlige dyr og pynt."
+},
+"no": {
+"name": "Vinterfest",
+"shortDescription": "Julekalender og pepperkaker",
+"longDescription": "Åpne en luke i julekalenderen hver dag, samle pepperkaker og bytt dem mot festlige dyr og pynt."
+},
+"fi": {
+"name": "Talvijuhla",
+"shortDescription": "Joulukalenteri ja piparkakut",
+"longDescription": "Avaa joulukalenterin luukku joka päivä, kerää piparkakkuja ja vaihda ne juhlaviin eläimiin ja koristeisiin."
+},
+"de-DE": {
+"name": "Winterfest",
+"shortDescription": "Adventskalender, Lebkuchen & Festtiere",
+"longDescription": "Öffne jeden Tag ein Türchen im Adventskalender, sammle Lebkuchen und tausche sie gegen festliche Tiere und Deko."
+}
+}
