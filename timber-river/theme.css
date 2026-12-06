@@ -1,0 +1,3 @@
+/* Timber River: Farbschema auf Basis der gemeinsamen style.css */
+:root{--bg:#0f1a24;--panel:#16283a;--line:#24425e;--text:#eef6ff;--dim:#a9c3dc;--amber:#ffb347}
+h1{color:#ffb347}
