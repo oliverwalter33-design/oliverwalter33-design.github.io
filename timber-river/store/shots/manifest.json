@@ -1,14 +1,74 @@
 [
  {
   "lang": "en",
-  "file": "en_1_s1_empire.jpg",
-  "size": 865242,
-  "md5": "b0b6fcabca416e6245f574a92602acff"
+  "file": "en_1_s2_mega.jpg",
+  "size": 810660,
+  "md5": "62f434227f9740b3dc8a2077962acfb6"
+ },
+ {
+  "lang": "en",
+  "file": "en_2_s3_river.jpg",
+  "size": 833484,
+  "md5": "7349bd1ebd855caf90de6f58b5d31108"
+ },
+ {
+  "lang": "en",
+  "file": "en_3_s4_jam.jpg",
+  "size": 755357,
+  "md5": "cbfa1e1d860816dc51effa33446795ff"
+ },
+ {
+  "lang": "en",
+  "file": "en_4_s5_harbor.jpg",
+  "size": 760620,
+  "md5": "711dcbfd440e36721088eb2575b60750"
+ },
+ {
+  "lang": "en",
+  "file": "en_5_s6_train.jpg",
+  "size": 807337,
+  "md5": "bd2414bead957c6de84afa1056e110fd"
+ },
+ {
+  "lang": "en",
+  "file": "en_6_s1_empire.jpg",
+  "size": 885569,
+  "md5": "513355f25e8d0b2d850ef25f0195615c"
  },
  {
   "lang": "de",
-  "file": "de_1_s1_empire.jpg",
-  "size": 874239,
-  "md5": "637a7538a79c070fea7a2b21f5b0af43"
+  "file": "de_1_s2_mega.jpg",
+  "size": 812091,
+  "md5": "1a657fe6ef6119ae97607f963fc9ddf2"
+ },
+ {
+  "lang": "de",
+  "file": "de_2_s3_river.jpg",
+  "size": 843000,
+  "md5": "f15f1dedd91842030c05c2321c401309"
+ },
+ {
+  "lang": "de",
+  "file": "de_3_s4_jam.jpg",
+  "size": 760350,
+  "md5": "abffc39dd8c07d0a3919fec3519bbd02"
+ },
+ {
+  "lang": "de",
+  "file": "de_4_s5_harbor.jpg",
+  "size": 760305,
+  "md5": "f949c2f3f1e874ea28df5c87febf20d3"
+ },
+ {
+  "lang": "de",
+  "file": "de_5_s6_train.jpg",
+  "size": 804759,
+  "md5": "7b51729d9538c48b80bc77b764d9b358"
+ },
+ {
+  "lang": "de",
+  "file": "de_6_s1_empire.jpg",
+  "size": 893919,
+  "md5": "9eb0af662d623465fa1eeb283e39180a"
  }
 ]
