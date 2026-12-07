@@ -30,13 +30,14 @@
 
   <h2>3. What happens between Vision Pro and your Mac</h2>
   <p>LookClick Helper captures the picture of your Mac’s display and sends it as a video stream to your Vision Pro. In return, LookClick sends pointer positions, clicks, scrolling and key presses to your Mac. All of this happens only inside your local network and only while you use the app. The stream is not stored or recorded anywhere.</p>
-  <p>To find your Mac, both apps use Bonjour (local network discovery). The pairing code and the name of your Mac are stored only on your own devices.</p>
+  <p>To make buttons, icons and text easier to hit, LookClick Helper reads where they are on your screen and sends only their position and size to your Vision Pro, not their content.</p>
+  <p>To find your Mac, both apps use Bonjour (local network discovery). When you pair, your Mac asks you to allow the Vision Pro. Your Mac then keeps a key and a name for this Vision Pro in its list of allowed devices, and your Vision Pro keeps a key and the name of your Mac. This stays on your own devices. You can remove a Vision Pro at any time under Allowed devices in the LookClick menu on your Mac.</p>
 
   <h2>4. Where you look and your hands</h2>
   <p>visionOS does not tell apps where you are looking. LookClick only receives the spot you tap at the moment you pinch, just like any other app on Vision Pro. Hand gestures are evaluated on the device and are not stored or shared.</p>
 
-  <h2>5. Your room (monitor mode, experimental)</h2>
-  <p>If you use the experimental mode on your real monitor, LookClick uses visionOS world sensing to recognise the pattern shown briefly on your monitors and to place the picture in their frame. This information stays on your Vision Pro, is only used while the mode is open, and is not stored or sent anywhere. The camera image itself is not available to the app.</p>
+  <h2>5. Your room (monitor mode)</h2>
+  <p>If you use the mode on your real monitor, LookClick uses visionOS world sensing to recognise the pattern shown briefly on your monitors and to place the picture in their frame. To keep the picture in place, the position of each monitor is kept on your Vision Pro while the mode is open and deleted when you leave it. Nothing of this is sent anywhere. The camera image itself is not available to the app.</p>
 
   <h2>6. Permissions on your Mac</h2>
   <p>LookClick Helper asks for <b>Screen &amp; System Audio Recording</b> (to send the picture), <b>Accessibility</b> (to move the pointer and click) and <b>Local Network</b> (to be found by Vision Pro). You can turn these off at any time in System Settings › Privacy &amp; Security.</p>
@@ -73,13 +74,14 @@
 
   <h2>3. Was zwischen Vision Pro und Mac passiert</h2>
   <p>LookClick Helper nimmt das Bild deines Mac-Bildschirms auf und schickt es als Videostream an deine Vision Pro. Umgekehrt schickt LookClick Mauspositionen, Klicks, Scrollen und Tastendrücke an deinen Mac. Das alles passiert nur in deinem lokalen Netzwerk und nur, solange du die App nutzt. Der Stream wird nirgends gespeichert oder aufgezeichnet.</p>
-  <p>Um deinen Mac zu finden, nutzen beide Apps Bonjour (Gerätesuche im lokalen Netz). Kopplungscode und Name deines Macs werden nur auf deinen eigenen Geräten gespeichert.</p>
+  <p>Damit du Knöpfe, Symbole und Text leichter triffst, liest LookClick Helper aus, wo sie auf deinem Bildschirm liegen, und schickt nur ihre Lage und Größe an deine Vision Pro, nicht ihren Inhalt.</p>
+  <p>Um deinen Mac zu finden, nutzen beide Apps Bonjour (Gerätesuche im lokalen Netz). Beim Koppeln fragt dein Mac, ob du die Vision Pro zulassen willst. Danach speichert dein Mac einen Schlüssel und einen Namen für diese Vision Pro in seiner Liste zugelassener Geräte, und deine Vision Pro speichert einen Schlüssel und den Namen deines Macs. Das bleibt auf deinen eigenen Geräten. Eine Vision Pro entfernst du jederzeit am Mac im LookClick-Menü unter Zugelassene Geräte.</p>
 
   <h2>4. Blick und Hände</h2>
   <p>visionOS verrät Apps nicht, wohin du schaust. LookClick erfährt nur die Stelle, die du in dem Moment antippst, in dem du die Finger zusammennimmst, wie jede andere App auf der Vision Pro auch. Handgesten werden auf dem Gerät ausgewertet und weder gespeichert noch weitergegeben.</p>
 
-  <h2>5. Dein Raum (Monitor-Modus, experimentell)</h2>
-  <p>Nutzt du den experimentellen Modus auf dem echten Monitor, verwendet LookClick die Umgebungserkennung von visionOS, um das kurz auf deinen Monitoren gezeigte Muster zu erkennen und das Bild in ihren Rahmen zu legen. Diese Informationen bleiben auf deiner Vision Pro, werden nur genutzt, solange der Modus offen ist, und weder gespeichert noch verschickt. Auf das Kamerabild selbst hat die App keinen Zugriff.</p>
+  <h2>5. Dein Raum (Monitor-Modus)</h2>
+  <p>Nutzt du den Modus auf dem echten Monitor, verwendet LookClick die Umgebungserkennung von visionOS, um das kurz auf deinen Monitoren gezeigte Muster zu erkennen und das Bild in ihren Rahmen zu legen. Damit das Bild an seinem Platz bleibt, wird die Lage jedes Monitors auf deiner Vision Pro festgehalten, solange der Modus offen ist, und beim Verlassen gelöscht. Nichts davon wird verschickt. Auf das Kamerabild selbst hat die App keinen Zugriff.</p>
 
   <h2>6. Berechtigungen am Mac</h2>
   <p>LookClick Helper fragt nach <b>Bildschirm- &amp; Systemaudioaufnahme</b> (um das Bild zu senden), <b>Bedienungshilfen</b> (um Maus und Klicks auszuführen) und <b>Lokales Netzwerk</b> (damit die Vision Pro den Mac findet). Du kannst sie jederzeit unter Systemeinstellungen › Datenschutz &amp; Sicherheit wieder ausschalten.</p>

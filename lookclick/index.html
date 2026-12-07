@@ -22,7 +22,7 @@
   <p style="margin-top:22px">
     <a class="btn" href="LookClick-Helper.zip" download>Download LookClick Helper for Mac</a>
   </p>
-  <p class="dim small">Free · 1.4 MB · macOS 14 or later · signed and notarized by Apple<br>
+  <p class="dim small">Free · 1.7 MB · macOS 14 or later · signed and notarized by Apple<br>
   LookClick itself is on the <a href="https://apps.apple.com/app/id6842085628">App Store for Apple Vision Pro</a> (one-time purchase, no subscription).</p>
 
   <img class="shot" src="shot-window.jpg" alt="A Mac desktop shown as a large window above two monitors on a desk" width="1600" height="900">
@@ -43,7 +43,7 @@
     </div>
     <div class="card">
       <h3>Stays on your network</h3>
-      <p>Vision Pro talks directly to your Mac. Encrypted, protected by a pairing code, no account, no tracking.</p>
+      <p>Vision Pro talks directly to your Mac. Encrypted, every new Vision Pro needs your OK on the Mac, no account, no tracking.</p>
     </div>
   </div>
 
@@ -70,16 +70,17 @@
     <li>Quit and reopen LookClick Helper once.</li>
     <li>Tip: choose <b>Start at login</b> in the menu bar icon, then the helper runs after every restart.</li>
   </ol>
-  <p>If your Mac has more than one display, pick the one you want to see under <b>Display</b> in the same menu.</p>
 
   <h3>2. On Vision Pro (first start)</h3>
   <ol>
     <li>Open <b>LookClick</b> and allow the requests, for example for the local network.</li>
     <li>On your Mac, click the LookClick icon in the menu bar. You’ll see a 6‑digit <b>pairing code</b>.</li>
-    <li>Type that code into LookClick on Vision Pro. You only do this once.</li>
-    <li>Tap your Mac’s name. Its screen opens as a window in front of you.</li>
+    <li>Type that code into LookClick on Vision Pro.</li>
+    <li>Your Mac now asks whether this Vision Pro may use it. Click <b>Allow</b>. Each code works only once, and you only do this once.</li>
+    <li>Choose how you want to see your Mac: <b>My monitors</b> (all displays of your Mac side by side in one window), <b>Virtual</b> (extra displays, see below) or <b>In monitor</b> (the picture in the frame of your real monitor).</li>
   </ol>
-  <p>Move the window with the bar underneath it, and make it bigger by dragging a corner, like any other window in Vision Pro.</p>
+  <p>Move the window with the bar underneath it, and make it bigger by dragging a corner, like any other window in Vision Pro. The bar above the window lets you switch between My monitors, Virtual and In monitor at any time.</p>
+  <p>To remove a Vision Pro from your Mac, open the LookClick menu on the Mac and choose <b>Allowed devices</b>.</p>
 
   <h3>3. Controls</h3>
   <table>
@@ -87,7 +88,9 @@
     <tr><td>Move the pointer</td><td>right</td><td>Look at the spot, pinch thumb and index finger</td></tr>
     <tr><td>Fine pointer movement</td><td>right</td><td>Keep the fingers together and move your hand</td></tr>
     <tr><td>Click</td><td>right</td><td>Let go, the click lands at the pointer</td></tr>
-    <tr><td>Drag (windows, files)</td><td>right</td><td>Tap twice, hold on the second tap, move, let go</td></tr>
+    <tr><td>Double-click</td><td>right</td><td>Pinch twice quickly</td></tr>
+    <tr><td>Drag (files, selections)</td><td>right</td><td>Tap twice, hold on the second tap, move, let go</td></tr>
+    <tr><td>Move a Mac window</td><td>right</td><td>Pinch anywhere on the window and hold still until the ring turns green, then move your hand</td></tr>
     <tr><td>Right-click</td><td>left</td><td>Short pinch</td></tr>
     <tr><td>Scroll</td><td>left</td><td>Pinch and move your hand up or down</td></tr>
     <tr><td>Type</td><td>both</td><td>On your Mac’s keyboard, or with the keyboard button under the window. It also opens by itself when you click into a text field.</td></tr>
@@ -97,15 +100,18 @@
   <h3>Image quality</h3>
   <p>In the <b>…</b> menu of the LookClick start window you can choose between <b>Balanced</b>, <b>Sharp</b> and <b>Maximum</b>. Maximum needs a fast Wi‑Fi connection. If the picture stutters, pick one step lower.</p>
 
-  <h2 id="monitor">On your real monitor <span class="badge">experimental</span></h2>
+  <h2 id="virtual">Virtual displays</h2>
+  <p>With <b>Virtual</b>, your Mac gets one or two extra displays that only exist in Vision Pro. Choose the size: <b>Standard</b> (16:9), <b>Wide</b> (21:9) or <b>Ultrawide</b> (32:9), and <b>One screen</b> or <b>Two screens</b>. Two screens sit side by side in one window, and the pointer moves from one to the other like on two real monitors. When you close the window, the virtual displays go away again.</p>
+
+  <h2 id="monitor">On your real monitor</h2>
   <img class="shot" src="shot-monitor.jpg" alt="Two real monitors on a desk, each showing a sharp live picture of the Mac" width="1600" height="900">
-  <p>Instead of a window, LookClick can put the sharp picture right into the frame of your real monitor, on two or three monitors at the same time. Tap <b>Show on the real monitor (experimental)</b> in the start window.</p>
+  <p>Instead of a window, LookClick can put the sharp picture right into the frame of your real monitor, on two or three monitors at the same time. Tap <b>In monitor</b> in the start window or in the bar above the Mac window.</p>
   <ol>
     <li>Your Mac briefly shows a colorful pattern on each display.</li>
-    <li>Look at each monitor calmly for about 2 seconds.</li>
+    <li>Look at each monitor calmly for a few seconds.</li>
     <li>The pattern disappears and the live picture appears in its place. Every gesture goes to the monitor you’re looking at.</li>
   </ol>
-  <div class="note">This mode is still experimental. Vision Pro slightly corrects the camera image of your room, so with fast head movements the picture can trail the real monitor a little. Flat monitors only. To go back to the window, pinch with both hands and pull them apart.</div>
+  <div class="note">Vision Pro slightly corrects the camera image of your room, so with fast head movements the picture can trail the real monitor a little. Flat monitors only. To go back to the window, pinch with both hands and pull them apart.</div>
 
   <h2 id="help">If something doesn’t work</h2>
   <table>
