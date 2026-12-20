@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Bitayo privacy information</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101621; color: #eef4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-size: 1rem; line-height: 1.65; }
+  a { color: #9cdeff; text-underline-offset: .18em; overflow-wrap: anywhere; }
+  a:hover { color: #d0f0ff; }
+  a:focus-visible { outline: 2px solid #9cdeff; outline-offset: 4px; border-radius: 2px; }
+  .wrap { width: min(100% - 2rem, 46rem); margin-inline: auto; }
+  header { border-bottom: 1px solid #2d3b50; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; flex-wrap: wrap; padding-block: .85rem; }
+  .brand { display: inline-flex; gap: .65rem; align-items: center; color: inherit; text-decoration: none; font-weight: 720; }
+  .brand img { width: 36px; height: 36px; border-radius: 8px; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+  nav a, footer { font-size: .9rem; }
+  main { width: min(100% - 2rem, 46rem); margin: clamp(2.2rem, 6vw, 4.5rem) auto; flex: 1; }
+  h1, h2 { line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }
+  h1 { margin: 0 0 .75rem; font-size: clamp(1.7rem, 7vw, 3.2rem); letter-spacing: -.025em; }
+  h2 { margin: 1.9rem 0 .55rem; font-size: 1.16rem; }
+  p { margin: .55rem 0 .9rem; }
+  time { color: #b6c4da; }
+  .hero { display: grid; grid-template-columns: auto 1fr; gap: clamp(1rem, 4vw, 2rem); align-items: center; padding-bottom: 1.8rem; }
+  .hero img { width: clamp(3.75rem, 17vw, 6.5rem); height: auto; border-radius: 20%; display: block; }
+  .hero p { color: #c1cde0; margin: 0; }
+  .actions { display: grid; gap: .65rem; }
+  .action { display: block; padding: .8rem 1rem; border: 1px solid #3c516a; background: #182332; border-radius: .65rem; text-decoration: none; font-weight: 650; }
+  .action:hover { background: #21344a; text-decoration: underline; }
+  footer { padding-block: 1rem 1.5rem; color: #b6c4da; border-top: 1px solid #2d3b50; }
+  footer .wrap { display: flex; gap: .4rem 1rem; justify-content: space-between; flex-wrap: wrap; }
+  @media (max-width: 24rem) { header .wrap { display: block; } header nav { margin-top: .55rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="icon.png" width="36" height="36" alt="">Bitayo</a>
+      <nav aria-label="Site navigation"><a href="privacy.html" aria-current="page">Privacy</a><a href="datenschutz.html">Datenschutz</a><a href="support.html">Support</a></nav>
+    </div>
+  </header>
+  <main>
+    <h1>Bitayo privacy information</h1>
+    <p>Updated <time datetime="2026-12-20">20 December 2026</time></p>
+    <h2>Who is responsible for Bitayo</h2>
+    <p>Oliver Walter · WaltHorizon Studios<br>Schweinheimer Straße 79<br>63743 Aschaffenburg, Germany<br><a href="mailto:walthorizon@gmx.de">walthorizon@gmx.de</a></p>
+    <h2>Location and motion</h2>
+    <p>Bitayo uses the location you allow to move your character and show encounters nearby. Motion data and the compass help with walking, counting distance and casting the fishing line. The save records the resulting game progress, such as the distance you have walked.</p>
+    <p>The game requests nearby map data through the Bitayo map service on Cloudflare and, when needed, through OpenFreeMap or Overpass. Map services receive the requested map areas and standard connection data such as the IP address. MET Norway receives rounded coordinates for the weather forecast.</p>
+    <p>If you use location search in the browser version, Nominatim receives the search term you enter and connection data such as your IP address. The iOS app does not use this search.</p>
+    <h2>Saved game and iCloud</h2>
+    <p>The game stores your progress and settings on the device. When iCloud is available to Bitayo, it may also hold a copy of your saved game. The backup may contain your player name, the place name and the position of your character on the game map. Coordinates of any home and entrance you mark stay on the device in new backups. Older iCloud backups may still contain them. iCloud access depends on your Apple settings. Bitayo does not create its own online player account.</p>
+    <h2>Camera, photos and sharing</h2>
+    <p>When you enable AR, Bitayo shows the camera view in battle. A photo quest records that you selected or took a picture. The app creates photo cards on the device. Cards show the date. City and neighbourhood are displayed only when you enable that option for the individual card. The iOS share sheet lets you choose whether to save a card or share it.</p>
+    <h2>Advertising and purchases</h2>
+    <p>Bonus boards offer optional rewarded videos. Google User Messaging Platform checks which advertising choices Bitayo must offer and shows the relevant controls where available. The app requests non-personalised ads from Google AdMob. Google may process connection, device, usage and diagnostic data for ad delivery, measurement and fraud prevention. This can include your IP address, approximate location inferred from it, device identifiers, ad interactions and crash reports. See <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">how Google processes data in partner apps</a>.</p>
+    <p>Apple handles in-app payments through the App Store. Bitayo processes product and transaction information to credit purchases and restore eligible purchases.</p>
+    <h2>Manage and delete your data</h2>
+    <p>You can change location, camera and motion permissions in iOS Settings. If Google offers ad privacy choices for your region, you can find them in the game’s privacy menu. You can withdraw ad consent there when that option is available.</p>
+    <p>Resetting the game from its menu deletes the local save and map on this device. An existing iCloud copy remains and may reappear after reinstalling the app or using another device. Manage the app’s iCloud access in Apple Settings under your name and “iCloud”. If Bitayo appears in iCloud storage management with a delete option, you can use it to remove the stored app data.</p>
+    <h2>Support</h2>
+    <p>If you email us, we process your email address, your message and any attachments you choose to send so that we can handle your request and reply. A short description, the app version, your device model and iOS version are often enough. Please leave out passwords and payment details.</p>
+    <h2>Your privacy rights</h2>
+    <p>Subject to the applicable legal conditions, you can request access, correction, erasure, restriction or portability of your personal data, or object to its processing. You can withdraw consent for future processing. You can also complain to a data protection authority, such as the <a href="https://www.lda.bayern.de/de/beschwerde.html" target="_blank" rel="noopener noreferrer">Bavarian Data Protection Authority</a>. Use the email address above to contact us about your rights.</p>
+    <h2>This website</h2>
+    <p>GitHub Pages hosts these pages. When you visit, GitHub logs your IP address for security purposes. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub’s hosting information</a>.</p>
+  </main>
+  <footer>
+    <div class="wrap"><span>WaltHorizon Studios</span><a href="https://oliverwalter33-design.github.io/impressum.html">Legal notice</a></div>
+  </footer>
+</body>
+</html>
