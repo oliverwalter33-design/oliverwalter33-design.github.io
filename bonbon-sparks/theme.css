@@ -1,0 +1,3 @@
+/* Bonbon Sparks: Farbschema auf Basis der gemeinsamen style.css */
+:root{--bg:#0b2340;--panel:#123a5e;--line:#2a5a84;--text:#f3f8ff;--dim:#b3cbe2;--amber:#ffc94d}
+h1{color:#ffc94d}
